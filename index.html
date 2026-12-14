@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,34 +18,14 @@
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('theme');
-        var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        var saved = localStorage.getItem('theme-pref');
+        var theme = saved === 'light' ? 'light' : 'dark';
         document.documentElement.dataset.theme = theme;
       } catch (e) {}
     })();
   </script>
   <style>
     :root,
-    [data-theme="light"] {
-      --paper: #f8f9fb;
-      --ink: #161b24;
-      --muted: #5a6577;
-      --rule: #dfe4ec;
-      --accent: #1d3d6f;
-      --soft: #edf2f8;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) {
-        --paper: #0f141c;
-        --ink: #e8edf4;
-        --muted: #9aa6b8;
-        --rule: #232d3d;
-        --accent: #8cb4f5;
-        --soft: #182232;
-      }
-    }
-
     [data-theme="dark"] {
       --paper: #0f141c;
       --ink: #e8edf4;
@@ -53,6 +33,15 @@
       --rule: #232d3d;
       --accent: #8cb4f5;
       --soft: #182232;
+    }
+
+    [data-theme="light"] {
+      --paper: #f8f9fb;
+      --ink: #161b24;
+      --muted: #5a6577;
+      --rule: #dfe4ec;
+      --accent: #1d3d6f;
+      --soft: #edf2f8;
     }
 
     * {
@@ -651,7 +640,7 @@
           <circle cx="12" cy="12" r="4"/>
           <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
         </svg>
-        <span id="theme-label">Dark mode</span>
+        <span id="theme-label">Light mode</span>
       </button>
     </aside>
 
@@ -1208,7 +1197,7 @@
       var label = document.getElementById('theme-label');
 
       function currentTheme() {
-        return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+        return document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
       }
 
       function syncLabel() {
@@ -1222,7 +1211,7 @@
       btn.addEventListener('click', function () {
         var next = currentTheme() === 'dark' ? 'light' : 'dark';
         document.documentElement.dataset.theme = next;
-        try { localStorage.setItem('theme', next); } catch (e) {}
+        try { localStorage.setItem('theme-pref', next); } catch (e) {}
         syncLabel();
       });
 
