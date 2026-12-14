@@ -1,895 +1,1260 @@
-<!DOCTYPE html>
-<html lang="en-us">
-
+<!doctype html>
+<html lang="en">
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="generator" content="Source Themes Academic ">
-
-  
-
-  
-  
-  
-  
-  
-  
-
-  
-
-  
-  
-  
-    
-  
-  <meta name="description" content="">
-
-  
-  <link rel="alternate" hreflang="en-us" href="https://honglee-econ.github.io/">
-
-  
-
-
-  
-  
-  
-  <meta name="theme-color" content="#2962ff">
-  
-
-  
-  
-  
-  
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.0/css/all.css" integrity="sha384-aOkxzJ5uQz7WBObEZcHvV5JvRW3TUc2rNPA7pe3AwnsUohiw1Vj2Rgx2KSOkF5+h" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.css" integrity="sha256-ygkqlh3CYSUri3LhQxzdcm0n1EQvH2Y+U5S2idbLtxs=" crossorigin="anonymous">
-
-    
-    
-    
-      
-    
-    
-      
-      
-        
-          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/github.min.css" crossorigin="anonymous" title="hl-light">
-          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" disabled>
-        
-      
-    
-
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.2.0/leaflet.css" integrity="sha512-M2wvCLH6DSRazYeZRIm1JnYyh22purTM+FDB5CsyxtQJYeKq83arPe5wgbNmcFXGqiSH2XR8dT/fJISVA1r/zQ==" crossorigin="anonymous">
-    
-
-    
-
-  
-
-  
-  
-  
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CRoboto:400,400italic,700%7CRoboto+Mono&display=swap">
-  
-
-  
-  
-  
-  <link rel="stylesheet" href="/css/academic.min.930280e25e7eda33df585b7fa20d4e00.css">
-
-  
-
-  
-  
-    <script>
-      window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
-      ga('create', 'UA-131353943-1', 'auto');
-      
-      ga('require', 'eventTracker');
-      ga('require', 'outboundLinkTracker');
-      ga('require', 'urlChangeTracker');
-      ga('send', 'pageview');
-    </script>
-    <script async src="https://www.google-analytics.com/analytics.js"></script>
-    
-    <script async src="https://cdnjs.cloudflare.com/ajax/libs/autotrack/2.4.1/autotrack.js" integrity="sha512-HUmooslVKj4m6OBu0OgzjXXr+QuFYy/k7eLI5jdeEy/F4RSgMn6XRWRGkFi5IFaFgy7uFTkegp3Z0XnJf3Jq+g==" crossorigin="anonymous"></script>
-    
-  
-  
-
-  
-  <link rel="alternate" href="/index.xml" type="application/rss+xml" title="Hong Lee">
-  
-
-  <link rel="manifest" href="/index.webmanifest">
-  <link rel="icon" type="image/png" href="/img/icon-32.png">
-  <link rel="apple-touch-icon" type="image/png" href="/img/icon-192.png">
-
+  <title>Hong Lee · Associate Research Fellow, KIET</title>
+  <meta name="description" content="Hong Lee (이홍), Associate Research Fellow at the Korea Institute for Industrial Economics & Trade (KIET) and Visiting Research Associate at Indiana University Kelley School of Business. Research in empirical industrial organization, competition policy, economics of digitization, and industrial policy.">
   <link rel="canonical" href="https://honglee-econ.github.io/">
-
-  
-  
-  
-  
-    
-    
-  
-  
-  <meta property="twitter:card" content="summary">
-  
-  <meta property="twitter:site" content="@econshishir">
-  <meta property="twitter:creator" content="@econshishir">
-  
-  <meta property="og:site_name" content="Hong Lee">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://honglee-econ.github.io/">
-  <meta property="og:title" content="Hong Lee">
-  <meta property="og:description" content=""><meta property="og:image" content="https://honglee-econ.github.io/img/icon-192.png">
-  <meta property="twitter:image" content="https://honglee-econ.github.io/img/icon-192.png"><meta property="og:locale" content="en-us">
-  
-    <meta property="og:updated_time" content="2020-02-21T00:00:00&#43;00:00">
-  
-
-  
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "https://honglee-econ.github.io/?q={search_term_string}",
-    "query-input": "required name=search_term_string"
-  },
-  "url": "https://honglee-econ.github.io/"
-}
-</script>
-
-
-  
-
-
-  
-
-
-  
-
-
-
-
-
-  <title>Hong Lee</title>
-  <style> 
-  
-    * {
-        font-family: 'Times New Roman', Times, serif;
-    }
-
-    h1, h2, h3, h4, h5, h6 {
-        font-family: 'Times New Roman', Times, serif;
-    }
-    
-    div.justify {
-        text-align: justify;
-        hyphens: auto;
-        -webkit-hyphens: auto;
-        word-spacing: -0.05em;
-    }
-
-    div.font {
-        font-size: 100%;
-    }
-  </style> <!-- This will change the whole font to Times New-->
-
-
-
-</head>
-
-<body id="top" class="white-theme" data-spy="scroll" data-offset="70" data-target="#navbar-main"> <!-- added class="dark-theme" to make dark theme default-->
-
-  <aside class="search-results" id="search">
-  <div class="container">
-    <section class="search-header">
-
-      <div class="row no-gutters justify-content-between mb-3">
-        <div class="col-6">
-          <h1>Search</h1>
-        </div>
-        <div class="col-6 col-search-close">
-          <a class="js-search" href="#"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
-        </div>
-      </div>
-
-      <div id="search-box">
-        
-        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
-        autocomplete="off" autocorrect="off" spellcheck="false" type="search">
-        
-      </div>
-
-    </section>
-    <section class="section-search-results">
-
-      <div id="search-hits">
-        
-      </div>
-
-    </section>
-  </div>
-</aside>
-
-
-  
-<nav class="navbar navbar-light fixed-top navbar-expand-lg py-0 compensate-for-scrollbar" id="navbar-main">
-  <div class="container">
-
-    
-      <a class="navbar-brand" href="/">Hong Lee</a>
-      
-      <button type="button" class="navbar-toggler" data-toggle="collapse"
-              data-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
-        <span><i class="fas fa-bars"></i></span>
-      </button>
-      
-
-    
-    <div class="collapse navbar-collapse" id="navbar">
-
-      
-      
-      <ul class="navbar-nav ml-auto">
-        
-
-        
-
-        
-        
-        
-          
-        
-
-        
-        
-        
-        
-        
-        
-          
-          
-          
-            
-          
-          
-        
-
-        <li class="nav-item">
-          <a class="nav-link " href="/"><span>Home</span></a>
-        </li>
-
-        
-        
-
-        
-
-        
-        
-        
-          
-        
-
-        
-        
-        
-        
-        
-        
-
-        <li class="nav-item">
-          <a class="nav-link " href="/cv/"><span>Curriculum Vitae</span></a>
-        </li>
-
-        
-        
-
-        
-
-        
-        
-        
-          
-        
-
-        
-        
-        
-        
-        
-        
-
-        <li class="nav-item">
-          <a class="nav-link " href="/research/"><span>Research</span></a>
-        </li>
-
-        
-        
-
-        
-
-        
-        
-        
-          
-        
-
-        
-        
-        
-        
-        
-        
-
-        <li class="nav-item">
-          <a class="nav-link " href="/teaching/"><span>Teaching</span></a>
-        </li>
-
-        
-        
-
-        
-
-        
-        
-        
-          
-        
-
-        
-        
-        
-        
-        
-        
-
-        <li class="nav-item">
-          <a class="nav-link " href="/my_resources/"><span>Resources</span></a>
-        </li>
-
-        
-        
-
-        
-
-        
-        
-        
-          
-            
-          
-        
-
-        
-        
-        
-        
-        
-     
-        
-        
-
-      
-
-        
-
-        
-        <!-- <li class="nav-item">
-          <a class="nav-link js-search" href="#"><i class="fas fa-search" aria-hidden="true"></i></a>
-        </li> -->
-        
-        <!-- Search form (hidden by default) -->
-        <!-- <div class="search-form-wrapper">
-            <form class="search-form">
-                <input type="text" class="search-input" placeholder="Search...">
-                <button type="submit" class="search-button"><i class="fas fa-search" aria-hidden="true"></i></button>
-            </form>
-        </div> -->
-        
-
-        
-        <!-- <li class="nav-item">
-          <a class="nav-link js-dark-toggle" href="#"><i class="fas fa-moon" aria-hidden="true"></i></a>
-        </li> -->
-        
-
-      </ul>
-
-    </div>
-  </div>
-</nav>
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-<span class="js-widget-page d-none"></span>
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-  
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-  
-
-  
-  
-  
-
-  
-  
-  
-  
-  
-
-  
-  
-
-  <section id="about" class="home-section wg-about   "  >
-    <div class="container">
-      
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-<div class="row">
-  <div class="col-12 col-lg-4">
-    <div id="profile">
-
-      
-      
-      <img class="portrait" src="/authors/admin/avatar_HL.jpg" alt="Avatar">
-      
-
-      <div class="portrait-title">
-        <h2>Hong Lee</h2>
-        <h3>Associate Research Fellow</h3>
-
-        
-        <h3><a href="https://www.kiet.re.kr/en/searchAll?collection=ALL&category=kiet_emp&query=LeeHONG&listCount=10&startCount=0" rel="noopener" target="_blank">Korea Institute for Industrial Economics &amp; Trade (KIET)</a></h3>
-
-       
-        
-      </div>
-
-      <ul class="network-icon" aria-hidden="true">
-        
-        
-        
-        
-          
-        
-        
-        
-        
-        <li>
-          <a href="/files/CV.pdf" >
-            <i class="ai ai-cv big-icon"></i>
-          </a>
-        </li>
-            
-              
-        
-        <li>
-          <a href="https://scholar.google.com/citations?user=6IZLllIAAAAJ&hl=en" target="_blank" rel="noopener">
-            <i class="ai ai-google-scholar big-icon"></i>
-          </a>
-         </li> 
-         
-        
-        
-        
-        
-             
-          
-        
-         <li>
-          <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4742756" target="_blank" rel="noopener">
-            <i class="fas fa-book big-icon"></i>
-          </a>
-        </li>
-        
-        
-        
-        
-        
-          
-        
-        
-        
-        
-        
-          
-        
-        <li>
-          <a href="https://github.com/honglee-econ" target="_blank" rel="noopener">
-            <i class="fab fa-github big-icon"></i>
-          </a>
-        </li>
-        
-        
-        
-        <li>
-          <a href="https://www.linkedin.com/in/hong-lee-304585159/" target="_blank" rel="noopener">
-            <i class="fab fa-linkedin big-icon"></i>
-          </a>
-        </li>        
-        
-        
-        
-        
-          
-        
-        
-        
-      </ul>
-
-    </div>
-  </div>
-  <div class="col-12 col-lg-8">
-
-  
-    <h1 style="font-variant: small-caps; font-family: 'Times New Roman', Times, serif;">
-      Introduction
-    </h1>
-
-    <p><div class="justify font">I am an Associate Research Fellow at the  <a href="https://www.kiet.re.kr/en" target="_blank"> Korea Institute for Industrial Economics & Trade (KIET)</a>. I received my Ph.D. in Business Economics & Public Policy at the Kelley School of Business, <a href="https://kelley.iu.edu/index.html" target="_blank">Indiana University</a>. My research focuses on industrial organization, industrial policy, and antitrust regulation. </div></p>
-
-    <div class="row">
-
-      
-
-      
-
-    </div>
-  </div>
-</div>
-
-    </div>
-  </section>
-
-
-
-      
-
-    
-    
-    
-    <script src="/js/mathjax-config.js"></script>
-    
-
-    
-    
-    
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.js" integrity="sha256-X5PoE3KU5l+JcX+w09p/wHl9AzK333C4hJ2I9S5mD4M=" crossorigin="anonymous"></script>
-
-      
-
-      
-        
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/highlight.min.js" integrity="sha256-aYTdUrn6Ow1DDgh5JTc3aDGnnju48y/1c8s1dgkYPQ8=" crossorigin="anonymous"></script>
-        
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/languages/r.min.js"></script>
-        
-      
-
-      
-      
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/MathJax.js?config=TeX-AMS_CHTML-full" integrity="sha256-GhM+5JHb6QUzOQPXSJLEWP7R73CbkisjzK5Eyij4U9w=" crossorigin="anonymous" async></script>
-      
-    
-
-    
-    
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.2.0/leaflet.js" integrity="sha512-lInM/apFSqyy1o6s89K4iQUKg6ppXEgsVxT35HbzUupEVRh2Eu9Wdl4tHj7dZO0s1uvplcYGmt3498TtHq+log==" crossorigin="anonymous"></script>
-    
-
-    
-    
-    <script>hljs.initHighlightingOnLoad();</script>
-    
-
-    
-    
-    <script>
-      // const search_index_filename = "/aaa.json";
-      const search_index_filename = "/index.json";
-      const i18n = {
-        'placeholder': "Search...",
-        'results': "results found",
-        'no_results': "No results found"
-      };
-      const content_type = {
-        'introduction': "Introduction",
-        'post': "Posts",
-        'project': "Projects",
-        'publication' : "Publications",
-        'talk' : "Talks"
-        };
-
-
-
-        document.addEventListener('DOMContentLoaded', function () {
-          fetchGitHubRepositoryContents('/honglee-econ.github.io') // Update to your repository name
-            .then(buildSearchIndex)
-            .then(startSearch);
-
-          function fetchGitHubRepositoryContents(repositoryPath) {
-            return fetch(`https://api.github.com/repos/honglee-econ/honglee-econ.github.io/contents${repositoryPath}`)
-              .then(response => response.json());
-          }
-          
-          function buildSearchIndex(contents) {
-            const promises = contents.map(item => {
-              if (item.type === 'file' && item.name.endsWith('.md')) {
-                return fetch(item.download_url)
-                  .then(response => response.text())
-                  .then(content => ({
-                    title: item.name,
-                    path: item.path,
-                    content: content
-                  }));
-              } else if (item.type === 'dir') {
-                return fetchGitHubRepositoryContents(item.path)
-                  .then(buildSearchIndex);
-              }
-              return null;
-            });
-
-            return Promise.all(promises)
-              .then(results => results.flat().filter(Boolean));
-          }
-
-          function startSearch(searchData) {
-            // Now you have the searchData which is an array of objects with title, path, and content
-            console.log('Search data:', searchData);
-
-      // Implement the rest of your search logic here
-      // ...
-      }
-    });
-
-
-
-    </script>
-    
-
-    
-    
-
-    
-    
-    <script id="search-hit-fuse-template" type="text/x-template">
-      <div class="search-hit" id="summary-{{key}}">
-      <div class="search-hit-content">
-        <div class="search-hit-name">
-          <a href="{{relpermalink}}">{{title}}</a>
-          <div class="article-metadata search-hit-type">{{type}}</div>
-          <p class="search-hit-description">{{snippet}}</p>
-        </div>
-      </div>
-      </div>
-    </script>
-    
-
-    
-    
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
-    
-
-    
-    
-
-    
-    
-
-    
-    
-    
-    
-    
-    
-    
-    
-    
-      
-    
-    
-    
-    
-    <script src="/js/academic.min.f8f695ea8337c0f623fb342ddda69281.js"></script>
-
-    
-
-
-
-
-
-
-  
-  <!-- <div class="container">
-    <footer class="site-footer">
-  
-
-  <p class="powered-by">
-    © <code>2023</code> Hong Lee &middot; 
-
-    Powered by the
-    <a href="https://sourcethemes.com/academic/" target="_blank" rel="noopener">Academic theme</a> for
-    <a href="https://gohugo.io" target="_blank" rel="noopener">Hugo</a>.
-
-    
-    <span class="float-right" aria-hidden="true">
-      <a href="#" id="back_to_top">
-        <span class="button_icon">
-          <i class="fas fa-chevron-up fa-2x"></i>
-        </span>
-      </a>
-    </span>
-    
-  </p>
-</footer>
-
-  </div> -->
-  
-
-  
-<div id="modal" class="modal fade" role="dialog">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">Cite</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        <pre><code class="tex hljs"></code></pre>
-      </div>
-      <div class="modal-footer">
-        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
-          <i class="fas fa-copy"></i> Copy
-        </a>
-        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
-          <i class="fas fa-download"></i> Download
-        </a>
-        <div id="modal-error"></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-
-
-<!-- <script>
-  document.addEventListener('DOMContentLoaded', function () {
-      var searchIcon = document.querySelector('.js-search');
-      var searchFormWrapper = document.querySelector('.search-form-wrapper');
-      var searchForm = document.querySelector('.search-form');
-      var searchInput = document.querySelector('.search-input');
-  
-      searchIcon.addEventListener('click', function (event) {
-          event.preventDefault();
-          searchFormWrapper.classList.toggle('active');
-          searchInput.focus();
-      });
-  
-      document.addEventListener('click', function (event) {
-          if (!searchFormWrapper.contains(event.target) && event.target !== searchIcon) {
-              searchFormWrapper.classList.remove('active');
-          }
-      });
-  
-      searchForm.addEventListener('submit', function (event) {
-          event.preventDefault();
-          var searchQuery = searchInput.value;
-          performSearch(searchQuery);
-      });
-  
-      function performSearch(query) {
-          // Implement your search logic here
-          // You might want to use AJAX to fetch search results or manipulate the DOM accordingly
-          console.log('Search query: ', query);
-          // Add your search logic here, e.g., update the page content with search results.
-      }
-  });
-  </script> -->
+  <meta property="og:title" content="Hong Lee · Associate Research Fellow, KIET">
+  <meta property="og:description" content="Hong Lee (이홍), Associate Research Fellow at KIET. Empirical industrial organization, competition policy, economics of digitization, and industrial policy.">
+  <meta property="og:image" content="https://honglee-econ.github.io/img/portrait.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231d3d6f'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='29' font-weight='700' fill='%23f8f9fb' text-anchor='middle'%3EHL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@500&display=swap" rel="stylesheet">
   <script>
-      function performSearch(query) {
-          fetch('https://raw.githubusercontent.com/YourUsername/YourRepository/main/path/to/index.json')
-            .then(response => response.json())
-            .then(data => {
-                const results = data.filter(entry =>
-                  entry.title.toLowerCase().includes(query.toLowerCase()) ||
-                  entry.content.toLowerCase().includes(query.toLowerCase())
-                );
-      
-                displaySearchResults(results);
-            })
-            .catch(error => {
-                console.error('Error fetching search index:', error);
-            });
-      }
-      
-      function displaySearchResults(results) {
-          const searchResultsContainer = document.getElementById('search-results');
-          searchResultsContainer.innerHTML = '';
-      
-          if (results.length === 0) {
-            searchResultsContainer.innerHTML = '<p>No results found.</p>';
-          } else {
-            results.forEach(entry => {
-                const resultItem = document.createElement('div');
-                resultItem.innerHTML = `<p><a href="${entry.path}">${entry.title}</a></p>`;
-                searchResultsContainer.appendChild(resultItem);
-            });
-          }
-      }
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
   </script>
-  
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    // Ensure the white-theme is applied by default
-    document.body.classList.remove('dark-theme');
-    document.body.classList.add('white-theme');
-  });
-</script>
+  <style>
+    :root,
+    [data-theme="light"] {
+      --paper: #f8f9fb;
+      --ink: #161b24;
+      --muted: #5a6577;
+      --rule: #dfe4ec;
+      --accent: #1d3d6f;
+      --soft: #edf2f8;
+    }
 
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --paper: #0f141c;
+        --ink: #e8edf4;
+        --muted: #9aa6b8;
+        --rule: #232d3d;
+        --accent: #8cb4f5;
+        --soft: #182232;
+      }
+    }
 
+    [data-theme="dark"] {
+      --paper: #0f141c;
+      --ink: #e8edf4;
+      --muted: #9aa6b8;
+      --rule: #232d3d;
+      --accent: #8cb4f5;
+      --soft: #182232;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 17px/1.7 "Source Serif 4", Georgia, serif;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .page {
+      display: grid;
+      grid-template-columns: 290px minmax(0, 1fr);
+      gap: 64px;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 40px 32px 72px;
+    }
+
+    aside {
+      position: sticky;
+      top: 36px;
+      align-self: start;
+    }
+
+    .portrait {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 3px;
+      display: block;
+      box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.45);
+    }
+
+    aside h1 {
+      font: 600 2.55rem/1.05 "Cormorant Garamond", Georgia, serif;
+      margin: 18px 0 4px;
+      letter-spacing: 0.005em;
+    }
+
+    aside .ko {
+      font: 500 1rem "Noto Sans KR", "Malgun Gothic", sans-serif;
+      color: var(--muted);
+      letter-spacing: 0.2em;
+    }
+
+    aside .role {
+      margin: 14px 0 0;
+      font: 500 0.98rem/1.45 Inter, sans-serif;
+    }
+
+    aside .aff {
+      margin: 3px 0 0;
+      font: 400 0.9rem/1.45 Inter, sans-serif;
+      color: var(--muted);
+    }
+
+    .contact {
+      list-style: none;
+      padding: 0;
+      margin: 18px 0 0;
+      border-top: 1px solid var(--rule);
+    }
+
+    .contact a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 2px;
+      border-bottom: 1px solid var(--rule);
+      font: 500 0.92rem Inter, sans-serif;
+      color: var(--ink);
+      transition: color 0.15s ease;
+    }
+
+    .contact a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      fill: none;
+      stroke: var(--accent);
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .contact a::after {
+      content: "↗";
+      margin-left: auto;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    nav.side {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font: 500 0.78rem Inter, sans-serif;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    nav.side a {
+      color: var(--muted);
+      transition: color 0.15s ease;
+    }
+
+    nav.side a:hover,
+    nav.side a.active {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .theme-toggle {
+      margin-top: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border: 1px solid var(--rule);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--muted);
+      font: 500 0.72rem/1 Inter, sans-serif;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .theme-toggle:hover {
+      background: var(--soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .theme-toggle:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .theme-toggle svg {
+      width: 14px;
+      height: 14px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .theme-toggle .icon-sun {
+      display: none;
+    }
+
+    .theme-toggle .icon-moon {
+      display: block;
+    }
+
+    [data-theme="dark"] .theme-toggle .icon-sun {
+      display: block;
+    }
+
+    [data-theme="dark"] .theme-toggle .icon-moon {
+      display: none;
+    }
+
+    main section {
+      padding: 0 0 48px;
+      scroll-margin-top: 32px;
+    }
+
+    main h2 {
+      font: 600 2.1rem/1.1 "Cormorant Garamond", Georgia, serif;
+      margin: 0 0 22px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    main h3 {
+      font: 600 0.74rem Inter, sans-serif;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 30px 0 6px;
+    }
+
+    main h2 + h3 {
+      margin-top: 18px;
+    }
+
+    .bio {
+      font-size: 1.08rem;
+      line-height: 1.75;
+      margin: 0 0 22px;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 10px 20px;
+      margin: 0 0 22px;
+      font-size: 0.98rem;
+    }
+
+    .facts dt {
+      font: 600 0.74rem/2.1 Inter, sans-serif;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .facts dd {
+      margin: 0;
+    }
+
+    .fields,
+    .courses {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    .fields li::before,
+    .courses li::before {
+      content: "·";
+      margin-right: 8px;
+      color: var(--accent);
+      font-style: normal;
+    }
+
+    .pub {
+      display: grid;
+      grid-template-columns: 88px minmax(0, 1fr);
+      gap: 0 18px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .pub:last-child {
+      border-bottom: 0;
+    }
+
+    .pub-year {
+      font: 500 0.82rem/1.95 Inter, sans-serif;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .pub-title {
+      margin: 0;
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 1.04rem;
+      line-height: 1.45;
+    }
+
+    .pub-authors {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 14px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 3px;
+    }
+
+    .pub-authors b {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .pub-venue {
+      font-size: 0.95rem;
+      margin-top: 2px;
+    }
+
+    .tag {
+      font: 600 0.66rem Inter, sans-serif;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-left: 10px;
+      vertical-align: 1px;
+    }
+
+    .lang {
+      font: 400 0.8rem Inter, sans-serif;
+      color: var(--muted);
+      margin-left: 8px;
+    }
+
+    .pub-actions {
+      margin-left: auto;
+      display: inline-flex;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin: 0;
+      padding: 0 9px 0 10px;
+      border: 1px solid var(--rule);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--accent);
+      font: 600 0.64rem/2 Inter, sans-serif;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-decoration: none;
+      -webkit-appearance: none;
+      appearance: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .pill:hover {
+      background: var(--soft);
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+
+    .pill:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .pill svg {
+      width: 11px;
+      height: 11px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .wp {
+      padding: 13px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .wp:last-child {
+      border-bottom: 0;
+    }
+
+    .wp-title {
+      font-weight: 600;
+      font-size: 1.03rem;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    .wp-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 12px;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 0.94rem;
+      font-style: italic;
+    }
+
+    .wp-meta .tag {
+      margin: 0;
+      font-style: normal;
+    }
+
+    .wp-meta .venue-inline {
+      font-style: normal;
+      color: var(--ink);
+    }
+
+    .wp-meta .pub-actions {
+      font-style: normal;
+    }
+
+    .teach-group + .teach-group {
+      margin-top: 22px;
+    }
+
+    .teach-head {
+      margin: 0 0 8px;
+      font-size: 1rem;
+    }
+
+    .teach-head span {
+      color: var(--muted);
+    }
+
+    footer {
+      grid-column: 2;
+      color: var(--muted);
+      font: 400 0.85rem Inter, sans-serif;
+      border-top: 1px solid var(--rule);
+      padding-top: 18px;
+    }
+
+    @media (max-width: 860px) {
+      .page {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        padding: 32px 18px 56px;
+      }
+
+      aside {
+        position: static;
+        text-align: center;
+      }
+
+      .portrait {
+        max-width: 210px;
+        margin: 0 auto;
+      }
+
+      nav.side {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 16px;
+      }
+
+      .contact a {
+        justify-content: center;
+      }
+
+      .contact a::after {
+        margin-left: 6px;
+      }
+
+      footer {
+        grid-column: 1;
+      }
+
+      .facts {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .facts dd {
+        margin-bottom: 12px;
+      }
+
+      .pub {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .pub-body {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .pub-authors {
+        display: contents;
+      }
+
+      .pub-actions {
+        order: 1;
+        margin: 6px 0 0;
+        align-self: flex-start;
+      }
+
+      .wp-meta .pub-actions {
+        margin-left: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      body,
+      .pill,
+      .theme-toggle {
+        transition: none;
+      }
+    }
+
+    @media print {
+      aside .contact,
+      nav.side,
+      .theme-toggle,
+      .pub-actions {
+        display: none;
+      }
+      aside {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <aside>
+      <img class="portrait" src="/img/portrait.jpg" width="600" height="600" alt="Portrait of Hong Lee">
+      <h1>Hong Lee</h1>
+      <div class="ko" lang="ko">이홍</div>
+      <p class="role">Associate Research Fellow</p>
+      <p class="aff">Korea Institute for Industrial Economics &amp; Trade (KIET)</p>
+
+      <ul class="contact">
+        <li>
+          <a href="/files/CV.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>
+              <path d="M14 3v5h5"/>
+              <path d="M9 13h6M9 17h6"/>
+            </svg>
+            Curriculum Vitae
+          </a>
+        </li>
+        <li>
+          <a href="mailto:honglee@kiet.re.kr">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3 7 9 6 9-6"/>
+            </svg>
+            honglee@kiet.re.kr
+          </a>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=6IZLllIAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 9l10-5 10 5-10 5z"/>
+              <path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/>
+            </svg>
+            Google Scholar
+          </a>
+        </li>
+      </ul>
+
+      <nav class="side" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#working-papers">Working Papers</a>
+        <a href="#korean-publications">Publications in Korean</a>
+        <a href="#teaching">Teaching</a>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <span id="theme-label">Dark mode</span>
+      </button>
+    </aside>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p class="bio">
+          I am an Associate Research Fellow at the
+          <a href="https://www.kiet.re.kr/en" target="_blank" rel="noopener">Korea Institute for Industrial Economics &amp; Trade (KIET)</a>
+          and a Visiting Research Associate at the Kelley School of Business,
+          <a href="https://kelley.iu.edu/" target="_blank" rel="noopener">Indiana University</a>.
+          I received my Ph.D. in Business Economics and Public Policy from Indiana University in 2025.
+          My research focuses on empirical industrial organization, competition policy, economics of digitization, and industrial policy.
+        </p>
+
+        <dl class="facts">
+          <dt>Employment</dt>
+          <dd>
+            Korea Institute for Industrial Economics &amp; Trade (KIET), Associate Research Fellow (2025–present)<br>
+            Kelley School of Business, Indiana University, Visiting Research Associate (2025–present)
+          </dd>
+          <dt>Education</dt>
+          <dd>
+            Ph.D. in Business Economics and Public Policy (Minor in Statistics), Indiana University (2025)<br>
+            M.A. in Economics, Sungkyunkwan University (2019)<br>
+            B.A. with Highest Honors in Global Economics, Sungkyunkwan University (2016)
+          </dd>
+        </dl>
+
+        <ul class="fields">
+          <li>Empirical Industrial Organization</li>
+          <li>Competition Policy</li>
+          <li>Economics of Digitization</li>
+          <li>Industrial Policy</li>
+        </ul>
+      </section>
+
+      <section id="publications">
+        <h2>Publications</h2>
+
+        <h3>Peer-Reviewed Journals</h3>
+        <div class="list">
+          <article class="pub">
+            <div class="pub-year">Forthcoming</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Conflict, Coexistence, or Complementarity: Industrial Policy and Competition Law in Comparative Perspective</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7172178" target="_blank" rel="noopener">
+                    Paper
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue"><i>Journal of Industry, Competition and Trade</i></div>
+            </div>
+          </article>
+        </div>
+
+        <h3>Book Chapters</h3>
+        <div class="list">
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Do Shared Marketing and Operations within Joint Ventures Have Differential Impacts on Airline Pricing?</h4>
+              <div class="pub-authors">
+                <span>with Jaehak Lee, Jeffrey T. Prince, and Daniel H. Simon</span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://doi.org/10.1108/S2212-160920260000013007" target="_blank" rel="noopener">
+                    Paper
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>Advances in Airline Economics</i>, 13th ed., edited by Nicholas G. Rupp, Emerald Publishing
+                <span class="tag">Book Chapter</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="working-papers">
+        <h2>Working Papers</h2>
+
+        <h3>Under Review</h3>
+        <div class="list wps">
+          <article class="wp">
+            <div class="wp-title">How Have Smartphones Changed the Structure of Online Content Consumption?</div>
+            <div class="wp-meta">
+              <span class="tag">Revise and resubmit</span>
+              <span class="venue-inline"><i>Journal of Industrial Economics</i></span>
+              <span>with Shane M. Greenstein and Jeffrey T. Prince</span>
+              <span class="pub-actions">
+                <a class="pill" href="https://ssrn.com/abstract=5359271" target="_blank" rel="noopener">
+                  Paper
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </span>
+            </div>
+          </article>
+
+          <article class="wp">
+            <div class="wp-title">Bid Rigging as Lifecycle Rent Allocation: Evidence from South Korea’s Water-Treatment Procurement</div>
+            <div class="wp-meta">
+              <span class="tag">Under review</span>
+              <span>with Jungmin Kim</span>
+              <span class="pub-actions">
+                <a class="pill" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7172198" target="_blank" rel="noopener">
+                  Paper
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </span>
+            </div>
+          </article>
+
+          <article class="wp">
+            <div class="wp-title">Competitive Effects of Joint Ventures in the U.S. International Airline Market</div>
+            <div class="wp-meta">
+              <span class="tag">Under review</span>
+              <span>with Jaehak Lee, Jeffrey T. Prince, and Daniel H. Simon</span>
+              <span class="pub-actions">
+                <a class="pill" href="https://ssrn.com/abstract=5583230" target="_blank" rel="noopener">
+                  Paper
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </span>
+            </div>
+          </article>
+        </div>
+
+        <h3>Working Papers</h3>
+        <div class="list wps">
+          <article class="wp">
+            <div class="wp-title">Rationing by the Calendar: Evidence from Budget-Limited Electric Vehicle Subsidies in South Korea</div>
+            <div class="wp-meta"><span>with Youngju Lee</span></div>
+          </article>
+
+          <article class="wp">
+            <div class="wp-title">Taxes Travel Faster in Crowded Markets: Local Competition and the Pass-Through of Fuel Tax Increases in South Korea</div>
+            <div class="wp-meta"><span>with Youngju Lee</span></div>
+          </article>
+
+          <article class="wp">
+            <div class="wp-title">Subsidizing Adoption, Taxing Reallocation: Evidence on Holding Requirements from the Used Electric Vehicle Market</div>
+            <div class="wp-meta"><span>with Youngju Lee</span></div>
+          </article>
+
+          <article class="wp">
+            <div class="wp-title">Flip and Flip Back: Two Government Turnovers and the Durability of Energy Transition Support in South Korea</div>
+            <div class="wp-meta"><span>with Youngju Lee</span></div>
+          </article>
+
+          <article class="wp">
+            <div class="wp-title">Compensated Fuel Price Caps under Energy Shocks: Incidence, Fiscal Exposure, and Exit Design</div>
+            <div class="wp-meta"><span>with Youngju Lee</span></div>
+          </article>
+
+          <article class="wp">
+            <div class="wp-title">Scheduled Damages, Notches, and Market Losses: Evidence from Dual Accident Disclosures</div>
+            <div class="wp-meta"><span>with Gahyeon Cheon and Nayeon Park</span></div>
+          </article>
+
+          <article class="wp">
+            <div class="wp-title">Hidden Upstream Suppliers, Intermediation, and Price Pass-Through in Durable-Goods Markets</div>
+          </article>
+
+          <article class="wp">
+            <div class="wp-title">How Price Floors Distort Benchmarks for Bid-Rigging Damages</div>
+            <div class="wp-meta"><span>with Jungmin Kim</span></div>
+          </article>
+        </div>
+
+        <h3>Work in Progress</h3>
+        <div class="list wps">
+          <article class="wp">
+            <div class="wp-title">From Cold-Start to Warm Reception: Knowledge Contribution as a Signaling Mechanism</div>
+            <div class="wp-meta"><span>with Rick Harbaugh and Minsoo Park</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="korean-publications">
+        <h2>Publications in Korean</h2>
+
+        <h3>Peer-Reviewed Journals</h3>
+        <div class="list">
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Reconsidering Competitive Concerns over Platform Self-Preferencing</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003352136" target="_blank" rel="noopener">
+                    Paper
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>Journal of Industrial Economics &amp; Trade</i>, 10(1), 56–86
+                <span class="tag">KCI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2023</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Estimating the Economic Value of the Online Marketplace for Legal Services</h4>
+              <div class="pub-authors">
+                <span>with Minsoo Park and Jungmin Kim</span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kdi.re.kr/eng/research/jepView?art_no=3509" target="_blank" rel="noopener">
+                    Paper
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>KDI Journal of Economic Policy</i>, 45(3), 49–73
+                <span class="tag">KCI</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h3>Policy Reports</h3>
+        <div class="list">
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Conditions for the Success of Heavy and Chemical Industrialization: Re-examining Lane (2025)</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/tpcView?tpc_no=4" target="_blank" rel="noopener">
+                    Report
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>KIET Issue Briefing (Industrial Policy Intelligence)</i>, November 10, 2026
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Mobile-Centered Online Consumption and Platform Industry Competitiveness</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/economyDetailView?detail_no=3394" target="_blank" rel="noopener">
+                    Article
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>Monthly KIET Industrial Economy</i>, No. 337 (October 2026)
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Price-Stabilizing Effects of an Oil Price Cap</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/issueView?issue_no=871" target="_blank" rel="noopener">
+                    Report
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>i-KIET Industrial Economic Issues</i>, No. 231 (2026-31), October 22, 2026
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Fuel-Type Market Structure and Policy Challenges in Korea’s Automotive Industry During Transition</h4>
+              <div class="pub-authors">
+                <span>with Bokyeong Jeon</span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/economyDetailView?detail_no=3369" target="_blank" rel="noopener">
+                    Article
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>Monthly KIET Industrial Economy</i>, No. 335 (August 2026)
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">The Paradox of Protectionist Industrial Policy: How Supply Weaponization Spurs Technological Innovation in Importing Countries</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/economyDetailView?detail_no=3239" target="_blank" rel="noopener">
+                    Article
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>Monthly KIET Industrial Economy</i>, No. 334 (July 2026)
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Empirical Analysis of Diminished Value in Auto Accidents and Policy Reform</h4>
+              <div class="pub-authors">
+                <span>with Gahyeon Cheon and Nayeon Park</span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/podataView?podata_no=384" target="_blank" rel="noopener">
+                    Report
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>KIET Policy Paper 2026-01</i>, July 3, 2026
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Industrial Policy and Competition Law</h4>
+              <div class="pub-authors">
+                <span>with Jihwan Joo</span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/ecoreviewDetailView?detail_no=1190" target="_blank" rel="noopener">
+                    Paper
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue"><i>KIET Industrial Economic Review</i>, Vol. 31, No. 3, May–June 2026</div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Policy Implications of Implementing an Oil Price Cap and the Way Forward</h4>
+              <div class="pub-authors">
+                <span>with Sungwook Hong</span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/issueView?issue_no=847" target="_blank" rel="noopener">
+                    Report
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>i-KIET Industrial Economic Issues</i>, No. 208 (2026-08), March 23, 2026, pp. 1–4
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Estimating Automobile Demand Incorporating Resale Value and Its Policy Implications</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/redataView?redata_no=159" target="_blank" rel="noopener">
+                    Report
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>KIET Research Paper 2026-01</i>, March 20, 2026 (ISBN 979-11-94827-81-8)
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Did Video Kill the Radio Star? The Endgame of a Ten-Year War Between LawTalk and the Korean Bar Association</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/ecoreviewDetailView?detail_no=1113" target="_blank" rel="noopener">
+                    Paper
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue"><i>KIET Industrial Economic Review</i>, Vol. 31, No. 1, pp. 74–85, January–February 2026</div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">The Asian Miracle and the Economics of Industrial Policy</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/economyDetailView?detail_no=3168" target="_blank" rel="noopener">
+                    Article
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>Monthly KIET Industrial Economy</i>, February 2026, pp. 64–77
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Regulatory Reform for Attracting Investment in Korea: Lessons from Ireland</h4>
+              <div class="pub-authors">
+                <span>with Sung Keun Park</span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/economyDetailView?detail_no=3154" target="_blank" rel="noopener">
+                    Article
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>Monthly KIET Industrial Economy</i>, January 2026, pp. 70–84
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2025</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Structural Diagnosis of Low Growth and Long-Term Growth Strategies</h4>
+              <div class="pub-authors">
+                <span>with Sung Keun Park et al.</span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/reportView?report_no=1159" target="_blank" rel="noopener">
+                    Report
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>KIET Research Report 2025-06</i>, December 31, 2025
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2025</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Disentangling the Price Effects of Joint Ventures in the International Airline Industry: Policy Lessons for South Korea</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.kiet.re.kr/research/ecoreviewDetailView?detail_no=1095" target="_blank" rel="noopener">
+                    Paper
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue"><i>KIET Industrial Economic Review</i>, Vol. 30, No. 5, pp. 42–52, September–October 2025</div>
+            </div>
+          </article>
+        </div>
+
+        <h3>Op-Eds</h3>
+        <div class="list">
+          <article class="pub">
+            <div class="pub-year">2024</div>
+            <div class="pub-body">
+              <h4 class="pub-title">The Economics of Expanding Medical School Enrollment: Lessons from the Increase in Lawyers under the Law School System</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.hani.co.kr/arti/opinion/because/1130802.html" target="_blank" rel="noopener">
+                    Article
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>The Hankyoreh</i>, March 5, 2024
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-year">2024</div>
+            <div class="pub-body">
+              <h4 class="pub-title">Expanding Medical School Quotas Will Not Reduce Physicians’ Incomes</h4>
+              <div class="pub-authors">
+                <span><b>Hong Lee</b></span>
+                <span class="pub-actions">
+                  <a class="pill" href="https://www.mk.co.kr/news/contributors/10954178" target="_blank" rel="noopener">
+                    Article
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </a>
+                </span>
+              </div>
+              <div class="pub-venue">
+                <i>Maeil Business Newspaper</i>, February 29, 2024, p. A26
+                <span class="lang">In Korean</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="teaching">
+        <h2>Teaching</h2>
+
+        <div class="teach-group">
+          <p class="teach-head"><b>Indiana University Bloomington</b> <span>· Associate Instructor (2021–2023)</span></p>
+          <ul class="courses">
+            <li>BUS-G202: Business, Government, and Society</li>
+          </ul>
+        </div>
+
+        <div class="teach-group">
+          <p class="teach-head"><b>Sungkyunkwan University</b> <span>· Teaching Assistant (2016–2018)</span></p>
+          <ul class="courses">
+            <li>GEC3204: Econometrics</li>
+            <li>GEC2003: Intermediate Microeconomics Theory</li>
+            <li>GEC2009: Introduction to Microeconomics</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Hong Lee · Korea Institute for Industrial Economics &amp; Trade (KIET) · Last updated December 2026
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      var label = document.getElementById('theme-label');
+
+      function currentTheme() {
+        return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+      }
+
+      function syncLabel() {
+        var dark = currentTheme() === 'dark';
+        label.textContent = dark ? 'Light mode' : 'Dark mode';
+        btn.setAttribute('aria-pressed', String(dark));
+      }
+
+      syncLabel();
+
+      btn.addEventListener('click', function () {
+        var next = currentTheme() === 'dark' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = next;
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        syncLabel();
+      });
+
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.side a'));
+      var sections = navLinks
+        .map(function (a) { return document.querySelector(a.getAttribute('href')); })
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && sections.length) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var id = '#' + entry.target.id;
+              navLinks.forEach(function (a) {
+                a.classList.toggle('active', a.getAttribute('href') === id);
+              });
+            }
+          });
+        }, { rootMargin: '-18% 0px -70% 0px' });
+
+        sections.forEach(function (sec) { observer.observe(sec); });
+      }
+    })();
+  </script>
 </body>
 </html>
